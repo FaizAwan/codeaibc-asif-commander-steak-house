@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-steak-house
-commander-steak-house by Asif
+# commander-steak-house
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-steak-house/
